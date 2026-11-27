@@ -1,15 +1,19 @@
 # Comparing Tanager-1 and EnMAP for mineral mapping
 
-[![tests](https://github.com/nasirlukman/tanager-enmap-comparison/actions/workflows/tests.yml/badge.svg)](https://github.com/nasirlukman/tanager-enmap-comparison/actions/workflows/tests.yml)
+[![tests](https://github.com/nasirlukman/Tanager-EnMap-Case-Study/actions/workflows/tests.yml/badge.svg)](https://github.com/nasirlukman/Tanager-EnMap-Case-Study/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+> **This repository is part of my submission to the
+> [2026 Tanager Open Data Competition](https://learn.planet.com/2026-Tanager-Open-Data-Competition.html)**
+> by Planet. The write-up of the submission is the blog post
+> [Comparing Tanager-1 and EnMAP Hyperspectral Imagery for Mineral Mapping](https://nasirlukman.github.io/blog/2026/tanager-1-enmap-comparison/).
 
 Find coincident Tanager-1 and EnMAP hyperspectral scenes, bring them to a
 common footing and compare how the two sensors see the same minerals: spectral
 shape, spectral roughness (noise) and absorption-feature depth.
 
-This is the code behind the blog post
-[Comparing Tanager-1 and EnMAP Hyperspectral Imagery for Mineral Mapping](https://nasirlukman.github.io/blog/2026/tanager-1-enmap-comparison/),
-written for the [2026 Tanager Open Data Competition](https://learn.planet.com/2026-Tanager-Open-Data-Competition.html).
+The repository holds all the code behind that post: from finding the overlapping
+scenes to the figures and tables.
 
 <p align="center">
   <img src="figures/continuum_removed.png" width="85%" alt="Continuum-removed VNIR and SWIR spectra of the disposal area from Tanager-1 and EnMAP, every pixel plus the mean">
@@ -39,8 +43,8 @@ the kaolinite Al-OH doublet in the SWIR. EnMAP is visibly rougher around 900–1
 ## Quick start
 
 ```bash
-git clone https://github.com/nasirlukman/tanager-enmap-comparison.git
-cd tanager-enmap-comparison
+git clone https://github.com/nasirlukman/Tanager-EnMap-Case-Study.git
+cd Tanager-EnMap-Case-Study
 pip install -e ".[interactive]"     # or: conda env create -f environment.yml
 pytest                              # optional
 ```

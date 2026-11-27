@@ -8,7 +8,7 @@ authors:
 version: 1.0.0
 date-released: 2026-11-27
 license: MIT
-repository-code: "https://github.com/nasirlukman/tanager-enmap-comparison"
+repository-code: "https://github.com/nasirlukman/Tanager-EnMap-Case-Study"
 url: "https://nasirlukman.github.io/blog/2026/tanager-1-enmap-comparison/"
 keywords:
   - hyperspectral
@@ -16,3 +16,4 @@ keywords:
   - EnMAP
   - mineral mapping
   - STAC
+  - Tanager Open Data Competition

@@ -32,7 +32,7 @@ interactive = ["jupyter", "ipyleaflet", "ipywidgets", "plotly"]
 dev = ["pytest"]
 
 [project.urls]
-Homepage = "https://github.com/nasirlukman/tanager-enmap-comparison"
+Homepage = "https://github.com/nasirlukman/Tanager-EnMap-Case-Study"
 "Blog post" = "https://nasirlukman.github.io/blog/2026/tanager-1-enmap-comparison/"
 
 [tool.setuptools]
