@@ -1,0 +1,26 @@
+name: tanager-enmap
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - rasterio
+  - geopandas
+  - shapely
+  - pyproj
+  - h5py
+  - pystac
+  - pystac-client
+  - requests
+  - tqdm
+  - jupyterlab
+  - ipyleaflet
+  - ipywidgets
+  - plotly
+  - pytest
+  - pip
+  - pip:
+      - -e .

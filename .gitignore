@@ -1,0 +1,20 @@
+# imagery is large: keep it out of git
+data/*
+!data/README.md
+*.h5
+*.nc
+*.tif
+*.TIF
+*.img
+*.hdr
+*.aux.xml
+*.part
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

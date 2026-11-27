@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tanager-enmap"
+version = "1.0.0"
+description = "Find, preprocess and compare coincident Tanager-1 and EnMAP hyperspectral scenes for mineral mapping"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muhamad Nasir Lukman" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "rasterio>=1.3",
+    "geopandas>=0.14",
+    "shapely>=2.0",
+    "pyproj>=3.5",
+    "h5py>=3.8",
+    "pystac>=1.8",
+    "pystac-client>=0.7",
+    "requests",
+    "tqdm",
+]
+keywords = ["hyperspectral", "Tanager-1", "EnMAP", "STAC", "mineral mapping", "remote sensing"]
+
+[project.optional-dependencies]
+interactive = ["jupyter", "ipyleaflet", "ipywidgets", "plotly"]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/nasirlukman/tanager-enmap-comparison"
+"Blog post" = "https://nasirlukman.github.io/blog/2026/tanager-1-enmap-comparison/"
+
+[tool.setuptools]
+packages = ["tanager_enmap"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

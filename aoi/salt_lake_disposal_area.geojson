@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "salt_lake_disposal_area",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "disposal_area", "description": "Polygon used for pixel statistics in the blog post" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -112.149665, 40.577411 ], [ -112.152927, 40.575129 ], [ -112.152026, 40.578258 ], [ -112.15106, 40.577329 ], [ -112.149665, 40.577411 ] ] ] } }
+]
+}

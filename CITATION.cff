@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Comparing Tanager-1 and EnMAP hyperspectral imagery for mineral mapping"
+type: software
+authors:
+  - family-names: Lukman
+    given-names: Muhamad Nasir
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/nasirlukman/tanager-enmap-comparison"
+url: "https://nasirlukman.github.io/blog/2026/tanager-1-enmap-comparison/"
+keywords:
+  - hyperspectral
+  - Tanager-1
+  - EnMAP
+  - mineral mapping
+  - STAC

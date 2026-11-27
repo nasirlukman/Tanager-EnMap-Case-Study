@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "salt_lake_overlap",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "tanager_id": "20250911_191547_88_4001", "tanager_datetime": "2025-09-11T19:15:47.894062Z", "tanager_cloud": 3.0, "tanager_sun_elev": 53.6, "tanager_sun_az": 176.3, "tanager_off_nadir": 15.4, "enmap_id": "ENMAP01-____L2A-DT0000148670_20250823T185008Z_006_V010502_20250825T171614Z", "enmap_datetime": "2025-08-23T18:50:08Z", "enmap_cloud": 13.0, "enmap_sun_elev": 59.06, "enmap_sun_az": 339.89, "enmap_off_nadir": 11.79, "overlap_area_sqkm": 61.47, "max_cloud_cover": 13.0, "time_range_days": 19.02, "delta_sun_elev": 5.46, "delta_off_nadir": 3.61 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -112.169504410750719, 40.683763234824802 ], [ -112.120878108376459, 40.675526520636069 ], [ -112.154854, 40.554369 ], [ -112.209046107097194, 40.561198609243441 ], [ -112.169504410750719, 40.683763234824802 ] ] ] } }
+]
+}
